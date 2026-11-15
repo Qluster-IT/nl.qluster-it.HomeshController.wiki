@@ -11,7 +11,7 @@ Finish [pairing](Getting-Started) and choose your target **Homey (Satellite)** d
 
 ## Prepare the receiver first
 
-Follow Receive your first event (in the paired app Wiki) on the receiving Homey. It creates a saved/enabled Satellite 1/1/1 **This Flowcard started** event named `WikiCheck`, with its **Text 1** token connected to a notification message.
+Follow [Receive your first event](https://github.com/Qluster-IT/nl.qluster-it.HomeshSatellite/wiki/Examples-Receive-Event) on the receiving Homey. It creates a saved/enabled Satellite 1/1/1 **This Flowcard started** event named `WikiCheck`, with its **Text 1** token connected to a notification message.
 
 Do not use Advanced Triggers or the Flow's display name as the destination.
 

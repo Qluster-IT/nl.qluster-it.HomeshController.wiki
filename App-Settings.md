@@ -28,6 +28,6 @@ For normal named-event use, leave it unchanged. For file playback, ensure Micro 
 
 ## Not connection settings
 
-This page has only that one app setting. Google speech **Language** is under [device settings](Device-Satellite#device-settings). Receiving PIN/token are under Satellite App Settings (in the paired app Wiki). Homesh has no manual Satellite HTTP-port setting.
+This page has only that one app setting. Google speech **Language** is under [device settings](Device-Satellite#device-settings). Receiving PIN/token are under [Satellite App Settings](https://github.com/Qluster-IT/nl.qluster-it.HomeshSatellite/wiki/App-Settings). Homesh has no manual Satellite HTTP-port setting.
 
 Next: [Micro Web Server example](Examples#local-file-playback) or [all actions](Device-Satellite-Flowcards-Actions).

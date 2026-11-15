@@ -15,7 +15,7 @@ Install Satellite on the receiving Homey first. Add **Homey (Satellite)** on Con
 
 The PIN hands Controller the receiving app's token. The selected discovery ID identifies the device; the address and token are stored with the device. No manual address or port field is supplied.
 
-See [Controller setup](Getting-Started) and Satellite PIN settings (in the paired app Wiki).
+See [Controller setup](Getting-Started) and [Satellite PIN settings](https://github.com/Qluster-IT/nl.qluster-it.HomeshSatellite/wiki/App-Settings).
 
 ## Device settings
 

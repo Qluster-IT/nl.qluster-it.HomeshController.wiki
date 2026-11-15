@@ -16,7 +16,7 @@
 
 On the **receiving Homey**, open Homesh Satellite's App Settings and read its four-digit PIN privately. Keep leading zeros.
 
-Satellite credential settings (in the paired app Wiki) explains the PIN and token. Do not generate a new token just to pair: installation already generates one.
+[Satellite credential settings](https://github.com/Qluster-IT/nl.qluster-it.HomeshSatellite/wiki/App-Settings) explains the PIN and token. Do not generate a new token just to pair: installation already generates one.
 
 ## Pair the device
 
@@ -34,7 +34,7 @@ Pairing discovers Homey's mDNS announcements and checks the Satellite online end
 
 Create the receiving Flow **first**, with Satellite's 1/1/1 **This Flowcard started** and Triggername `WikiCheck`. Save it. Then use the corresponding Controller **Start Flowcard** action to send text `Hello office`, number `42`, and yes/no **Yes**.
 
-Follow [the complete sending example](Examples-Send-Event) and the receiving steps (in the paired app Wiki). The expected result is a receiving Flow action showing the supplied text, not merely a green sending card.
+Follow [the complete sending example](Examples-Send-Event) and [the receiving steps](https://github.com/Qluster-IT/nl.qluster-it.HomeshSatellite/wiki/Examples-Receive-Event). The expected result is a receiving Flow action showing the supplied text, not merely a green sending card.
 
 If the name is missing, check [Trigger name missing](Troubleshooting#trigger-name-missing).
 

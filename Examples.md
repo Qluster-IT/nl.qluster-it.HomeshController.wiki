@@ -7,7 +7,7 @@
 
 ## Start with the small test
 
-[Send your first event](Examples-Send-Event) and prepare its receiver (in the paired app Wiki). Confirm one changed text value arrives before adding device actions.
+[Send your first event](Examples-Send-Event) and [prepare its receiver](https://github.com/Qluster-IT/nl.qluster-it.HomeshSatellite/wiki/Examples-Receive-Event). Confirm one changed text value arrives before adding device actions.
 
 ## Control a local lamp remotely
 
