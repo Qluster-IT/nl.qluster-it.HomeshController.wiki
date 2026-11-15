@@ -1,0 +1,16 @@
+**Homesh Controller**
+
+- [Home](Home)
+- [Setup](Getting-Started)
+- [Compatibility](Compatibility)
+- [Devices](Devices)
+  - [Satellite Flowcards](Device-Satellite-Flowcards)
+    - [Actions](Device-Satellite-Flowcards-Actions)
+- [App Settings](App-Settings)
+- [Flows](Flows)
+- [Examples](Examples)
+- [Features](Features-and-Limitations)
+- [Troubleshooting](Troubleshooting)
+- [Privacy](Security-and-Privacy)
+- [Protocol](Protocol)
+- [Sources](Community-and-Sources)
