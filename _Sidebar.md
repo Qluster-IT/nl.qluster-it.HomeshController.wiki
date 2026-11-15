@@ -1,16 +1,25 @@
-**Homesh Controller**
+## Homesh Controller
 
 - [Home](Home)
-- [Setup](Getting-Started)
-- [Compatibility](Compatibility)
+- [Getting started](Getting-Started)
+- [App settings](App-Settings)
 - [Devices](Devices)
-  - [Satellite Flowcards](Device-Satellite-Flowcards)
-    - [Actions](Device-Satellite-Flowcards-Actions)
-- [App Settings](App-Settings)
+    - [Homey (Satellite)](Device-Satellite)
+        - [Flowcards](Device-Satellite-Flowcards)
+            - [Actions](Device-Satellite-Flowcards-Actions)
 - [Flows](Flows)
 - [Examples](Examples)
-- [Features](Features-and-Limitations)
+    - [Send your first event](Examples-Send-Event)
 - [Troubleshooting](Troubleshooting)
-- [Privacy](Security-and-Privacy)
+
+## Guides
+
+- [Compatibility](Compatibility)
+- [Features and limits](Features-and-Limitations)
+- [Security and privacy](Security-and-Privacy)
 - [Protocol](Protocol)
 - [Sources](Community-and-Sources)
+
+## Integrations
+
+- [Homesh Satellite](App-Homesh-Satellite)
